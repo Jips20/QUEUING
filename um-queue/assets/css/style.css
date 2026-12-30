@@ -1,0 +1,6 @@
+:root{--blue:#0b4f9c;--red:#b3202a}
+body{background:#eef2f7}
+.top{background:var(--blue);color:#fff;border-bottom:5px solid var(--red);padding:.8rem 1rem;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:space-between;align-items:center}
+.ticket{max-width:460px;margin:auto;background:#fff;padding:1.5rem;border-top:8px solid var(--red);border-bottom:3px dashed #9aa8ba}
+.panel{background:#fff;padding:1.25rem}
+.btn-primary{background:var(--blue);border-color:var(--blue)}
